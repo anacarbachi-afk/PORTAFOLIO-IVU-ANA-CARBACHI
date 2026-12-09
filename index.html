@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio Académico</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+    <!-- Muñeco corriendo -->
+    <div class="runner">🏃‍♀️</div>
+
+    <!-- Encabezado -->
+    <header>
+        <h1>Mi Portafolio Académico</h1>
+        <p>Tecnología en Desarrollo de Software</p>
+    </header>
+
+    <!-- Menú -->
+    <nav>
+        <ul>
+            <li>
+                <button class="menu-btn" onclick="abrirModal('sobreMiModal')">
+                    👩‍💻 Sobre mí
+                </button>
+            </li>
+
+            <li>
+                <button class="menu-btn" onclick="abrirModal('modulosModal')">
+                    📚 Módulos
+                </button>
+            </li>
+
+            <li>
+                <button class="menu-btn" onclick="abrirModal('habilidadesModal')">
+                    🚀 Habilidades
+                </button>
+            </li>
+
+            <li>
+                <button class="menu-btn" onclick="abrirModal('contactoModal')">
+                    📞 Contacto
+                </button>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Presentación -->
+    <section id="inicio">
+
+        <div class="presentacion">
+
+            <img src="img/foto.jpeg" alt="Foto de perfil">
+
+            <div>
+
+                <h2>Hola, soy Ana María Carbachi Colorado</h2>
+
+                <p>
+                    Estudiante de Tecnología en Desarrollo de Software.
+                    Este portafolio reúne las evidencias, proyectos y
+                    aprendizajes adquiridos durante mi formación académica.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- VENTANA SOBRE MÍ -->
+
+    <div id="sobreMiModal" class="modal">
+
+        <div class="modal-contenido">
+
+            <span class="cerrar" onclick="cerrarModal('sobreMiModal')">
+                &times;
+            </span>
+
+            <h2>👩‍💻 Sobre mí</h2>
+
+            <p>
+                Soy estudiante de Tecnología en Desarrollo de Software de la Universidad del Valle. Me apasiona aprender, no solo como apoyo a mi formación, sino como parte de mi crecimiento personal. Disfruto la programación y la creación de soluciones tecnológicas.
+            </p>
+
+            <p>
+                Fuera del código, me mueven las artes marciales, que me enseñaron disciplina, enfoque y constancia. Soy amante del manga y la animación, y aunque no me dedico a crear arte, amo apreciarlo en cada detalle, en cada historia y en cada mundo que construye, Me gustan los libros de género investigativo y de terror psicológico, y el genero de fantacia.
+            </p>
+
+        </div>
+
+    </div>
+
+   <!-- VENTANA MÓDULOS -->
+
+<div id="modulosModal" class="modal">
+
+    <div class="modal-contenido">
+
+        <span class="cerrar" onclick="cerrarModal('modulosModal')">
+            &times;
+        </span>
+
+        <h2>📚 Módulos de Inserción a la Vida Universitaria</h2>
+
+        <div class="contenedor-modulos">
+
+            <button class="modulo-card" onclick="abrirModal('perfilModal')">
+                📌 Mi Perfil Pro
+            </button>
+
+            <button class="modulo-card" onclick="abrirModal('estresModal')">
+                😟 Estrés Universitario
+            </button>
+
+            <button class="modulo-card" onclick="abrirModal('tiempoModal')">
+                ⏰ Run Time & Scheduling
+            </button>
+
+            <button class="modulo-card" onclick="abrirModal('estudioModal')">
+                📚 Técnicas de Estudio
+            </button>
+
+            <button class="modulo-card" onclick="abrirModal('ecosistemaModal')">
+                🏛️⚖️🌳Ecosistema Univalle, Normatividad, Sedes y Dependencias
+            </button>
+
+            <button class="modulo-card" onclick="abrirModal('comunicacionModal')">
+                💬 Comunicación y Teamwork
+            </button>
+
+            <button class="modulo-card" onclick="abrirModal('finalModal')">
+                🎓 Finalización del Curso
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- MODAL 1 -->
+
+<div id="perfilModal" class="modal">
+
+    <div class="modal-contenido">
+
+        <span class="cerrar" onclick="cerrarModal('perfilModal')">
+            &times;
+        </span>
+
+        <h2>📌 Módulo 1: Mi Perfil Pro - Emoción vs Sentimiento</h2>
+
+
+        <p>
+            En este módulo trabajamos el reconocimiento de las emociones y los sentimientos
+            mediante diferentes recursos visuales y audiovisuales. Analizamos mapas emocionales,
+            observamos cómo las emociones se manifiestan en el cuerpo y reflexionamos sobre la
+            importancia de identificar nuestros estados emocionales durante la vida universitaria.
+        </p>
+
+        <h3>📝 Actividad realizada</h3>
+
+        <p>
+            Participé en la actividad "Code Review – Discóforum", donde exploramos la relación
+            entre la música y las emociones. Escuchamos diferentes canciones e identificamos
+            las reacciones emocionales que generaban, las sensaciones físicas asociadas y el
+            significado que cada persona interpretaba de ellas.
+        </p>
+
+        <p>
+            Posteriormente reflexionamos sobre cómo una misma canción puede producir emociones
+            distintas dependiendo de las experiencias, recuerdos y contexto de cada individuo.
+            Finalmente construimos una playlist emocional universitaria en grupo.
+        </p>
+
+        <h3>😊 ¿Cómo me sentí?</h3>
+
+        <p>
+            Me sentí identificada con muchas de las emociones abordadas durante la actividad.
+            Fue interesante comprender que las emociones forman parte de la experiencia
+            universitaria y que reconocerlas permite gestionarlas de una manera más saludable.
+            También disfruté compartir experiencias con mis compañeros y escuchar diferentes
+            puntos de vista.
+        </p>
+
+        <h3>💡 Reflexión personal</h3>
+
+        <p>
+            Este módulo me permitió diferenciar entre emociones y sentimientos, entendiendo que
+            las emociones son respuestas inmediatas mientras que los sentimientos se construyen a
+            partir de la interpretación de esas emociones. Aprendí que reconocer cómo me siento
+            es fundamental para afrontar los desafíos académicos y personales de manera más
+            consciente.
+        </p>
+
+        <p>
+            Además comprendí que herramientas cotidianas como la música pueden influir
+            positivamente en el estado de ánimo, la concentración y la motivación, convirtiéndose
+            en un recurso valioso para el bienestar durante la vida universitaria.
+        </p>
+        <h3>📸 Evidencias</h3>
+<img src="img/perfil1.png" class="evidencia" alt="Mapa de emociones">
+
+
+    </div>
+
+</div>
+
+<!-- MODAL 2 -->
+
+<div id="estresModal" class="modal">
+    <div class="modal-contenido">
+        <span class="cerrar" onclick="cerrarModal('estresModal')">&times;</span>
+
+        <h2>😟 Estrés en la Formación Universitaria</h2>
+
+       <p>
+Durante este módulo exploramos el concepto de estrés en la vida universitaria y aprendimos
+a diferenciar entre el eustrés (estrés adaptativo) y el distrés (estrés desadaptativo).
+También analizamos cómo el estrés puede manifestarse física y emocionalmente cuando no es
+gestionado adecuadamente.
+</p>
+
+<h3>📝 Actividad realizada</h3>
+
+<p>
+Participé en la actividad grupal denominada <strong>Inspectores del Estrés</strong>, cuyo
+objetivo era aplicar los conceptos aprendidos a situaciones reales relacionadas con la vida
+universitaria.
+</p>
+
+<p>
+En equipo analizamos un caso asignado y respondimos preguntas relacionadas con los factores
+estresores presentes, las emociones que podría experimentar el estudiante, el tipo de estrés
+que se estaba manifestando y las acciones que podrían contribuir a afrontar la situación de
+manera saludable.
+</p>
+
+<p>
+Posteriormente elaboramos un <strong>Mapa de Navegación del Estrés Universitario</strong>,
+una representación visual que permitió identificar demandas, posibles respuestas emocionales,
+recursos de apoyo y estrategias para gestionar el estrés de forma adecuada.
+</p>
+
+<h3>😊 ¿Cómo me sentí?</h3>
+
+<p>
+Durante la actividad me sentí interesada porque los casos analizados mostraban situaciones
+que pueden ocurrir durante la vida universitaria. Esto me permitió reflexionar sobre mis
+propias experiencias y comprender que muchas de las dificultades académicas generan emociones
+similares en diferentes estudiantes.
+</p>
+
+<p>
+El trabajo colaborativo también favoreció el intercambio de ideas y experiencias, permitiéndome
+conocer diferentes formas de afrontar situaciones estresantes.
+</p>
+
+<h3>💡 Reflexión personal</h3>
+
+<p>
+Este módulo me ayudó a comprender que el estrés no siempre tiene consecuencias negativas.
+Aprendí que, cuando es gestionado adecuadamente, puede actuar como un impulsor para alcanzar
+metas y desarrollar habilidades de adaptación.
+</p>
+
+<p>
+También comprendí que ignorar las señales de estrés puede afectar tanto la salud física como
+el rendimiento académico. Por ello considero importante desarrollar hábitos de organización,
+autocuidado y búsqueda de apoyo cuando sea necesario.
+</p>
+
+<p>
+La actividad me permitió identificar herramientas que podré aplicar durante mi trayectoria
+universitaria para afrontar los desafíos académicos de una forma más consciente y saludable.
+</p>
+ <h3>📸 Evidencias</h3>
+<img src="img/perfil2.png" class="evidencia" alt="Mapa de emociones">
+    </div>
+</div>
+
+<!-- MODAL 3 -->
+
+<div id="tiempoModal" class="modal">
+    <div class="modal-contenido">
+        <span class="cerrar" onclick="cerrarModal('tiempoModal')">&times;</span>
+
+        <h2>⏰ Run Time & Scheduling</h2>
+<p>
+En este módulo trabajamos la gestión del tiempo y la construcción de nuevas rutinas universitarias.
+Analizamos cómo la procrastinación, las distracciones y la falta de planificación pueden afectar
+el rendimiento académico. También aprendimos estrategias como Time Blocking, Deep Work y la
+importancia de establecer objetivos autorregulados para mejorar la organización personal.
+</p>
+
+<h3>📝 Actividad realizada</h3>
+
+<p>
+La actividad principal fue el Sprint de Optimización: Mi Semana Posible. Este ejercicio consistió
+en analizar la forma en que utilizaba mi tiempo diariamente, identificar actividades que consumían
+más tiempo o energía de lo esperado y reconocer aquellos hábitos que estaban interfiriendo con mis
+responsabilidades académicas.
+</p>
+
+<p>
+A partir de este diagnóstico establecí tres metas concretas y medibles para mejorar mi organización.
+Posteriormente diseñé una planificación semanal mediante bloques de tiempo, distribuyendo clases,
+espacios de estudio, trabajo, descanso, actividades personales y tiempos de transición para afrontar
+imprevistos.
+</p>
+
+<p>
+Durante siete días llevé un registro de la ejecución de mi planificación. En este proceso identifiqué
+diversos "bugs" o dificultades, analizando las causas que afectaban el cumplimiento de los horarios
+propuestos y planteando estrategias de mejora para optimizar mi rendimiento.
+</p>
+
+<p>
+Finalmente realicé una reflexión sobre mi propio "Runtime", evaluando aspectos positivos, dificultades
+encontradas y oportunidades de mejora relacionadas con la administración del tiempo.
+</p>
+
+<h3>😊 ¿Cómo me sentí?</h3>
+
+<p>
+Este fue uno de los módulos que más me desafió durante el curso porque coincidió con una semana de
+cierre contable, una etapa laboral especialmente exigente en la que debía cumplir múltiples
+responsabilidades en tiempos muy ajustados. Al mismo tiempo debía responder a los compromisos
+académicos propios de mi proceso universitario.
+</p>
+
+<p>
+Durante el desarrollo de la actividad experimenté momentos de presión al intentar equilibrar las
+obligaciones laborales, académicas y personales. En varias ocasiones sentí que el tiempo disponible
+no era suficiente para realizar todas las tareas planeadas, especialmente cuando aparecían situaciones
+inesperadas que alteraban la planificación inicial.
+</p>
+
+<p>
+Sin embargo, esta experiencia me permitió reconocer con mayor claridad cuáles son mis principales
+dificultades al organizar el tiempo y comprender la importancia de establecer prioridades realistas.
+También me ayudó a identificar hábitos que afectan mi productividad y que pueden mejorarse mediante
+una mejor planificación.
+</p>
+
+<h3>💡 Reflexión personal</h3>
+
+<p>
+Antes de desarrollar esta actividad consideraba que la gestión del tiempo consistía principalmente
+en organizar horarios y elaborar listas de tareas. Sin embargo, comprendí que administrar el tiempo
+implica también tomar decisiones conscientes sobre las prioridades, reconocer las limitaciones
+personales y adaptarse a situaciones cambiantes.
+</p>
+
+<p>
+La experiencia de aplicar la actividad durante una semana tan exigente me permitió comprender que
+la planificación perfecta no existe. Aprendí que los imprevistos forman parte de la vida cotidiana
+y que una buena organización debe contemplar espacios para ajustarse a ellos sin generar frustración
+ni afectar el bienestar personal.
+</p>
+
+<p>
+Uno de los aprendizajes más importantes fue reconocer que el descanso, la alimentación, el sueño y
+el tiempo personal son elementos fundamentales para mantener un rendimiento académico sostenible.
+Muchas veces se piensa que ser productivo consiste en ocupar cada minuto del día, pero comprendí que
+la productividad también depende de mantener un equilibrio saludable entre las diferentes áreas de
+la vida.
+</p>
+
+<p>
+Este módulo me permitió reflexionar sobre la manera en que tomo decisiones relacionadas con mi tiempo.
+Comprendí que organizar adecuadamente mis actividades no solo mejora el cumplimiento de mis
+responsabilidades universitarias, sino que también contribuye a reducir el estrés, aumentar la
+motivación y mantener un mayor bienestar físico y emocional.
+</p>
+
+<p>
+Considero que esta fue una de las experiencias más significativas del curso porque me permitió aplicar
+los conceptos aprendidos a una situación real de mi vida, demostrando que la gestión del tiempo es una
+habilidad que seguiré fortaleciendo tanto en mi formación académica como en mi desarrollo profesional.
+</p>
+<h3>📸 Evidencias</h3>
+<img src="img/perfil3.png" class="evidencia" alt="Mapa de emociones">
+    </div>
+</div>
+
+<!-- MODAL 4 -->
+
+<div id="estudioModal" class="modal">
+    <div class="modal-contenido">
+        <span class="cerrar" onclick="cerrarModal('estudioModal')">&times;</span>
+
+        <h2>📚 Técnicas de Estudio Universitario</h2>
+
+       <p>
+Durante este módulo exploramos diferentes técnicas de estudio orientadas a mejorar el aprendizaje universitario. Analizamos la diferencia entre estudiar de manera pasiva y estudiar de manera activa, comprendiendo que el éxito académico no depende únicamente de dedicar más tiempo al estudio, sino de utilizar estrategias adecuadas para aprender de forma significativa.
+</p>
+
+<h3>📝 Actividad realizada</h3>
+
+<p>
+La actividad inició con el análisis de la situación de Camila, una estudiante que dedicaba muchas horas al estudio, pero cuyos resultados no reflejaban el esfuerzo realizado. A partir de este caso reflexionamos sobre la importancia de utilizar métodos de aprendizaje efectivos y no limitarse únicamente a la lectura repetitiva o la memorización.
+</p>
+
+<p>
+Posteriormente conocimos diversas estrategias de estudio activo, entre ellas la repetición espaciada, la elaboración y el intercalado. Estas técnicas permitieron comprender cómo el cerebro procesa y retiene la información cuando existe participación activa del estudiante en la construcción del conocimiento.
+</p>
+
+<p>
+Como actividad grupal, a mi equipo le correspondió investigar la herramienta digital <strong>Quizlet</strong>. Analizamos sus funciones principales, exploramos sus aplicaciones para el estudio y evaluamos tanto sus ventajas como sus limitaciones. También debíamos proponer una situación universitaria donde su uso resultara útil y justificar por qué podría convertirse en una herramienta efectiva para el aprendizaje.
+</p>
+
+<p>
+Finalmente elaboramos una presentación con nuestras conclusiones, explicando para qué sirve Quizlet, cuáles son sus beneficios para la organización del estudio, sus posibles limitaciones y en qué contextos podría apoyar el proceso académico de los estudiantes universitarios.
+</p>
+
+<h3>😊 ¿Cómo me sentí?</h3>
+
+<p>
+Este módulo me resultó muy interesante porque me permitió reflexionar sobre la forma en que suelo estudiar y aprender. En muchas ocasiones se piensa que dedicar más tiempo a una actividad garantiza mejores resultados, pero las actividades desarrolladas demostraron que la calidad de las estrategias utilizadas puede ser incluso más importante que la cantidad de horas invertidas.
+</p>
+
+<p>
+La investigación sobre Quizlet despertó mi interés porque descubrí una herramienta práctica que facilita la organización de conceptos, la memorización activa y la preparación para evaluaciones. También me gustó compartir opiniones con mis compañeros y conocer diferentes métodos que utilizan para estudiar y afrontar las exigencias académicas.
+</p>
+
+<p>
+Me sentí motivada al reconocer que existen recursos tecnológicos que pueden hacer más dinámico y efectivo el proceso de aprendizaje, especialmente cuando se utilizan de manera consciente y como complemento de otras estrategias de estudio.
+</p>
+
+<h3>💡 Reflexión personal</h3>
+
+<p>
+Este módulo me permitió comprender que aprender no significa únicamente leer información o memorizar contenidos. Aprendí que el verdadero aprendizaje requiere participación activa, análisis, comprensión y la capacidad de relacionar nuevos conocimientos con experiencias previas.
+</p>
+
+<p>
+La experiencia de conocer herramientas como Quizlet me hizo reflexionar sobre la importancia de aprovechar la tecnología de manera positiva dentro de la formación académica. Comprendí que estas herramientas pueden convertirse en aliadas importantes cuando se utilizan para reforzar el estudio y mejorar la organización del aprendizaje.
+</p>
+
+<p>
+También entendí que cada estudiante aprende de forma diferente y que no existe una única técnica que funcione para todas las personas. Por ello considero importante experimentar con diferentes estrategias hasta encontrar aquellas que mejor respondan a mis necesidades, fortalezas y objetivos académicos.
+</p>
+
+<p>
+Como resultado de este módulo, reconozco la importancia de desarrollar hábitos de estudio más activos y conscientes. Considero que los conocimientos adquiridos me ayudarán a optimizar mi aprendizaje durante la carrera y a enfrentar de manera más eficaz los retos académicos que se presenten en el futuro.
+</p>
+<h3>📸 Evidencias</h3>
+<img src="img/perfil4.png" class="evidencia" alt="Mapa de emociones">
+    </div>
+</div>
+
+<!-- MODAL 5 -->
+
+<div id="ecosistemaModal" class="modal">
+    <div class="modal-contenido">
+        <span class="cerrar" onclick="cerrarModal('ecosistemaModal')">&times;</span>
+
+        <h2>🏛️ Ecosistema Univalle</h2>
+
+<p>
+Durante este módulo conocimos la estructura organizacional de la Universidad del Valle,
+los servicios que ofrece a los estudiantes y la forma en que se articulan los procesos
+académicos y administrativos dentro de la institución.
+</p>
+
+<h3>📝 Actividad realizada</h3>
+
+<p>
+A través de diferentes recursos audiovisuales exploramos el funcionamiento general de la
+Universidad del Valle, reconociendo aspectos relacionados con la gestión académica,
+los trámites estudiantiles, las dependencias institucionales y las rutas de atención
+disponibles para la comunidad universitaria.
+</p>
+
+<p>
+También conocimos servicios fundamentales para el desarrollo de la vida universitaria,
+como la biblioteca, bienestar universitario, las diferentes sedes de la institución
+y los mecanismos de apoyo académico y personal que se encuentran disponibles para los estudiantes.
+</p>
+
+<p>
+Dentro de la actividad "Decodificando el ADN Académico" analizamos el Proyecto Educativo
+del Programa (PEP) de Tecnología en Desarrollo de Software. En equipo realizamos una
+búsqueda de información para comprender mejor la estructura del programa, los perfiles
+de egreso, las competencias que se esperan desarrollar y las oportunidades profesionales
+que ofrece la carrera.
+</p>
+
+<p>
+Además revisamos aspectos relacionados con los derechos y deberes de los estudiantes,
+el régimen disciplinario universitario y la proyección social de la universidad,
+comprendiendo la importancia de estos elementos dentro de la formación integral.
+</p>
+
+<h3>😊 ¿Cómo me sentí?</h3>
+
+<p>
+Este módulo me permitió conocer aspectos de la universidad que anteriormente desconocía.
+Me sentí interesada al descubrir la cantidad de recursos, servicios y oportunidades de
+apoyo que la institución ofrece a los estudiantes para acompañar su proceso académico y personal.
+</p>
+
+<p>
+También me ayudó a sentirme más vinculada con mi programa académico, ya que pude comprender
+mejor cuáles son los objetivos de la carrera, las competencias que desarrollaré durante
+mi formación y las posibilidades profesionales que existen una vez finalice mis estudios.
+</p>
+
+<p>
+La actividad despertó mi curiosidad sobre diferentes espacios de la universidad que aún
+no conocía y me motivó a aprovechar de manera más consciente los recursos institucionales
+que están disponibles para apoyar mi aprendizaje.
+</p>
+
+<h3>💡 Reflexión personal</h3>
+
+<p>
+Antes de este módulo veía la universidad principalmente como el lugar donde asisto a clases.
+Sin embargo, comprendí que la Universidad del Valle es un sistema mucho más amplio que
+integra servicios académicos, administrativos, culturales, deportivos y de bienestar
+que buscan apoyar la formación integral de los estudiantes.
+</p>
+
+<p>
+Conocer el Proyecto Educativo del Programa me permitió entender mejor la dirección que
+tendrá mi proceso de formación y la importancia de cada una de las asignaturas dentro
+del desarrollo de las competencias profesionales del tecnólogo en Desarrollo de Software.
+</p>
+
+<p>
+También comprendí que ser estudiante universitario implica asumir responsabilidades,
+conocer los derechos que me protegen y actuar de manera ética y respetuosa dentro de la
+comunidad académica.
+</p>
+
+<p>
+Considero que este módulo fortaleció mi sentido de pertenencia hacia la institución y me
+permitió visualizar con mayor claridad mi proyecto de formación profesional. Ahora tengo
+una mejor comprensión de los recursos que puedo utilizar durante mi carrera y de las
+oportunidades que ofrece la universidad para apoyar mi crecimiento académico y personal.
+</p>
+<h3>📸 Evidencias</h3>
+<img src="img/perfil5.png" class="evidencia" alt="Mapa de emociones">
+    </div>
+</div>
+
+
+<!-- MODAL 8 -->
+
+<div id="comunicacionModal" class="modal">
+    <div class="modal-contenido">
+        <span class="cerrar" onclick="cerrarModal('comunicacionModal')">&times;</span>
+
+        <h2>💬 Comunicación, Soft Skills & Teamwork</h2>
+
+<p>
+Durante este módulo abordamos la importancia de la comunicación y el trabajo en equipo dentro del ámbito académico y profesional. La sesión fue inicialmente orientada por Bienestar Universitario y posteriormente complementada por la docente del curso, permitiéndonos comprender la comunicación desde diferentes perspectivas.
+</p>
+
+<h3>📝 Actividad realizada</h3>
+
+<p>
+Durante la clase analizamos diferentes formas de comunicación y los factores que intervienen en el proceso comunicativo. Comprendimos que la comunicación no depende únicamente de las palabras que utilizamos, sino también del contexto, el receptor, el canal empleado y la intención con la que se transmite el mensaje.
+</p>
+
+<p>
+Reflexionamos sobre la importancia de la comunicación oral, escrita y digital dentro de los espacios académicos y profesionales. También analizamos situaciones relacionadas con el trabajo en equipo, la resolución de conflictos y la construcción de relaciones basadas en el respeto y la escucha activa.
+</p>
+
+<p>
+Uno de los aspectos que más llamó mi atención fue la comunicación escrita, especialmente por su relación con el desarrollo de software. Comprendí que, además de programar, los profesionales de tecnología deben documentar procesos, redactar correos, escribir requerimientos, elaborar informes técnicos y comunicarse claramente con usuarios, clientes y equipos de trabajo.
+</p>
+
+<p>
+Durante la actividad también revisamos recomendaciones para la comunicación institucional, identificando buenas prácticas para redactar mensajes formales, solicitudes y comunicaciones académicas de manera clara, respetuosa y efectiva.
+</p>
+
+<h3>😊 ¿Cómo me sentí?</h3>
+
+<p>
+Este fue uno de los módulos que más disfruté porque abordó habilidades que considero fundamentales para cualquier profesión y para la vida cotidiana. Me resultó interesante descubrir que la comunicación es un proceso mucho más complejo de lo que normalmente imaginamos y que factores como el contexto, la interpretación y la forma de transmitir los mensajes pueden modificar completamente el resultado de una interacción.
+</p>
+
+<p>
+También me motivó comprender la relación que existe entre la comunicación y mi futura profesión. Antes asociaba el desarrollo de software principalmente con la programación, pero esta actividad me ayudó a reconocer que un buen profesional también necesita comunicar ideas, documentar procesos y trabajar de manera colaborativa con otras personas.
+</p>
+
+<h3>💡 Reflexión personal</h3>
+
+<p>
+Este módulo me permitió comprender que la comunicación es una de las habilidades más importantes tanto en el ámbito académico como en el profesional. Aprendí que expresar ideas con claridad, escuchar activamente y adaptar los mensajes según el contexto son competencias fundamentales para construir relaciones efectivas y evitar malentendidos.
+</p>
+
+<p>
+La reflexión más significativa para mí fue entender que el desarrollo de software no consiste únicamente en escribir código. Detrás de cada proyecto existen reuniones, documentación, requerimientos, correos, presentaciones y trabajo colaborativo. Por esta razón, la capacidad de comunicarse adecuadamente resulta tan importante como las habilidades técnicas.
+</p>
+
+<p>
+También comprendí que una buena comunicación favorece el trabajo en equipo, fortalece la convivencia y contribuye a resolver conflictos de manera respetuosa. Considero que desarrollar esta habilidad será clave para mi formación universitaria y para mi desempeño futuro como profesional del área tecnológica.
+</p>
+
+<p>
+Al finalizar este módulo comprendí que la tecnología conecta sistemas, pero la comunicación conecta personas. Por ello considero que fortalecer mis habilidades comunicativas será tan importante como continuar desarrollando mis conocimientos técnicos durante la carrera.
+</p>
+<h3>📸 Evidencia</h3>
+
+<img src="img/perfil6.png" class="evidencia" alt="Comunicación y trabajo en equipo">
+    </div>
+</div>
+
+<!-- MODAL 9 -->
+
+<div id="finalModal" class="modal">
+    <div class="modal-contenido">
+        <span class="cerrar" onclick="cerrarModal('finalModal')">&times;</span>
+
+        <h2>🎓 Finalización del Curso IVU</h2>
+
+       <h3>😊 ¿Cómo me sentí?</h3>
+
+<p>
+La presentación del proyecto final generó inicialmente una sensación de preocupación e incertidumbre. Al escuchar todo lo que debía incluir el portafolio, percibí la magnitud del trabajo y la responsabilidad que implicaba recopilar las evidencias, organizar la información y reflexionar sobre cada una de las experiencias vividas durante el curso.
+</p>
+
+<p>
+En ese momento me sentí exigida por el reto académico, especialmente porque debía estructurar adecuadamente cada módulo y representar de manera clara los aprendizajes adquiridos. Sin embargo, a medida que fui comprendiendo los objetivos del proyecto y avanzando en su construcción, esa preocupación inicial se transformó en motivación e interés.
+</p>
+
+<p>
+El desarrollo del portafolio me permitió valorar el trabajo realizado durante el semestre y reconocer que muchas de las herramientas abordadas en el curso podían aplicarse directamente a esta actividad.
+</p>
+
+<h3>💡 Reflexión personal</h3>
+
+<p>
+La elaboración de este portafolio se convirtió en una oportunidad para integrar todos los conocimientos y experiencias desarrollados a lo largo del curso. Más allá de ser una actividad evaluativa, representó un ejercicio de análisis personal que me permitió revisar mi proceso de aprendizaje y reconocer mi crecimiento durante la vida universitaria.
+</p>
+
+<p>
+Durante el desarrollo del proyecto comprendí que muchos de los temas trabajados en los diferentes módulos estaban estrechamente relacionados. Aspectos como la gestión del tiempo, el manejo del estrés, la comunicación, el autoconocimiento y las estrategias de aprendizaje dejaron de ser conceptos aislados para convertirse en herramientas prácticas que podía aplicar para afrontar este desafío académico.
+</p>
+
+<p>
+También comprendí que los proyectos complejos pueden generar preocupación al inicio, especialmente cuando involucran múltiples elementos y requieren organización. Sin embargo, al dividir el trabajo en etapas, establecer prioridades y avanzar de manera progresiva, es posible afrontar las dificultades de forma más tranquila y efectiva.
+</p>
+
+<p>
+Considero que la construcción de este portafolio me permitió fortalecer habilidades de organización, reflexión y autoevaluación. Además, me ayudó a reconocer la importancia de documentar los aprendizajes y valorar el proceso recorrido durante mi formación universitaria.
+</p>
+<h3>📸 Evidencia</h3>
+
+<img src="img/perfil7.png" class="evidencia" alt="Comunicación y trabajo en equipo">
+
+<h3>Mi cara cuando explicaron el proyecto final</h3>
+
+
+<video controls class="video-evidencia">
+    <source src="video/perfil8.mp4" type="video/mp4">
+    Tu navegador no soporta el video.
+</video>
+    
+</video>
+</div>
+
+        </div>
+
+    </div>
+
+</div>
+        </div>
+
+    </div>
+
+    <!-- VENTANA HABILIDADES -->
+
+    <div id="habilidadesModal" class="modal">
+
+        <div class="modal-contenido">
+
+            <span class="cerrar" onclick="cerrarModal('habilidadesModal')">
+                &times;
+            </span>
+
+            <h2>🚀 Habilidades</h2>
+
+            <ul>
+                <li>🐍 Python </li>
+                <li>🕵️‍♀️ Detective de errores - Resolución de problemas</li>
+                <li>🧠 Lógica de programación</li>
+                <li>🤝 Trabajo en equipo y comunicación asertiva</li>
+                <li>🚀 Aprendizaje rápido y adaptabilidad</li>
+                <li>💡 Creatividad y buena vibra bajo presión</li>
+                <li>⏰ Gestión del tiempo y organización</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+    <!-- VENTANA CONTACTO -->
+
+    <div id="contactoModal" class="modal">
+
+        <div class="modal-contenido">
+
+            <span class="cerrar" onclick="cerrarModal('contactoModal')">
+                &times;
+            </span>
+
+            <h2>📞 Contacto</h2>
+
+            <p>Universidad del Valle</p>
+
+            <p>Tecnología en Desarrollo de Software</p>
+
+            <p>Ana María Carbachi Colorado</p>
+
+            <p> 📞Tel: 3227813929</p>
+
+           <p>📧 ana.carbachi@correounivalle.edu.co</p>
+
+
+        </div>
+
+    </div>
+
+    <!-- JavaScript -->
+
+    <script>
+
+        function abrirModal(id) {
+            document.getElementById(id).style.display = "block";
+        }
+
+        function cerrarModal(id) {
+            document.getElementById(id).style.display = "none";
+        }
+
+        window.onclick = function (event) {
+
+            let modales = document.querySelectorAll(".modal");
+
+            modales.forEach(function (modal) {
+
+                if (event.target === modal) {
+                    modal.style.display = "none";
+                }
+
+            });
+
+        }
+
+    </script>
+
+</body>
+
+</html>
